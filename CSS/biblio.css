@@ -1,0 +1,15 @@
+.biblio {
+  width: 90%;
+  margin:25 ;
+  padding: 20px 40px;
+  font: 1.2em sans-serif;
+}
+
+.biblio-body {
+  margin-left: 10px;
+  line-height: 2;
+}
+
+.biblio h2 {font-family: sans-serif; color: #000000; font-size: 1.5rem;}
+.auteur {font-family: sans-serif; color: gray; font-size: 1rem;}
+.biblio p {font-family: sans-serif; color: #000000; font-size: 1rem;}
